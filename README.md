@@ -25,3 +25,7 @@ The demo turns the 12-week PACE proposal into a tangible product surface. The di
 ## Portfolio
 
 Portfolio context: https://www.mr-nagabhushanaraju-s.engineer/agents
+
+## Live demo
+
+GitHub Pages: https://nagabhushanarajus.github.io/apex-fleet-intelligence/
