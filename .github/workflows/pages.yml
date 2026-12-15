@@ -2,7 +2,7 @@ name: Deploy APEX Fleet Intelligence
 
 on:
   push:
-    branches: [master]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
